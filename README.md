@@ -12,11 +12,17 @@ Ce laboratoire désigne le programme de recherche appliquée interne d'Oppdrag.t
 
 Ce dépôt est le portail documentaire du programme. Il ne constitue pas un laboratoire académique accrédité et ne revendique à ce stade aucune publication évaluée par les pairs.
 
+## Orientation scientifique prioritaire
+
+**Statistical Foundations of Reliable Machine Learning** — Fondements statistiques de la fiabilité du machine learning. Le programme privilégie l'identification et l'inférence de la performance prédictive lorsque les informations nécessaires à l'évaluation sont incomplètes ou évolutives. Les travaux sur la normalisation statistique sont mis en veille ; les autres axes ci-dessous restent des intérêts de recherche, sans engagement d'exécution simultanée.
+
+La stratégie est exploratoire. Aucun résultat original ni publication acceptée n'est revendiqué. Voir la [charte scientifique](RESEARCH_CHARTER.md) et le [programme scientifique](ROADMAP.md).
+
 ## Axes scientifiques
 
 | Axe | Questions étudiées | Statut |
 | --- | --- | --- |
-| Statistiques et apprentissage automatique | Robustesse du prétraitement, normalisation, distribution des données, généralisation | Programme de recherche |
+| Statistiques et apprentissage automatique | Identifiabilité du risque, évaluation sous information incomplète, robustesse et surveillance | Priorité exploratoire |
 | Recherche d'information et IA documentaire | Pertinence de la récupération, fidélité des réponses, citations et abstention | Programme de recherche |
 | Modèles de langage locaux | Compromis qualité, latence, mémoire et consommation de ressources | Axe envisagé |
 | Intelligence documentaire | Extraction structurée et validation des informations | Axe envisagé |
@@ -69,7 +75,7 @@ Le portail est accessible publiquement. Aucune licence générale de réutilisat
 
 ## English
 
-Oppdrag.tech Applied Research Lab is the company's internal applied research programme in Dijon, France. Our research interests include robust statistical preprocessing, information retrieval, trustworthy RAG, local language models, document intelligence, anomaly detection and software engineering.
+Oppdrag.tech Applied Research Lab is the company's internal applied research programme in Dijon, France. Our primary exploratory focus is statistical foundations of reliable machine learning, especially identification and inference of predictive performance under incomplete feedback. Other research interests include robust statistical preprocessing, information retrieval, trustworthy RAG, local language models, document intelligence, anomaly detection and software engineering.
 
 This repository contains the research roadmap, governance principles and experimental reporting templates. It is not an accredited academic laboratory or a claim of peer-reviewed publications. Research outcomes will be distinguished from hypotheses, prototypes and planned work.
 
