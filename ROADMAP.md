@@ -1,13 +1,14 @@
 # Programme scientifique
 
-Version initiale — décembre 2026.
+Révision stratégique — 10 décembre 2026.
 
 Ce programme indique des orientations, sans présumer du résultat des expériences ni de dates de publication.
 
 | ID | Domaine | Question de recherche | Première étape | État |
 | --- | --- | --- | --- | --- |
-| R01 | Statistiques / ML | Dans quelles conditions un prétraitement robuste améliore-t-il la généralisation ? | Revue de littérature et définition des baselines | Prioritaire |
-| R02 | Recherche documentaire / RAG | Quels compromis entre pertinence, fidélité et abstention ? | Corpus autorisé et protocole d'évaluation | Prioritaire |
+| R01 | Statistiques / ML | Que peut-on identifier et inférer sur le risque prédictif sous information incomplète ? | Revue concurrentielle, formalisation et validation de faisabilité | Priorité exploratoire |
+| R01-A | Normalisation statistique adaptative | Robustesse du prétraitement | Travaux conservés | En veille |
+| R02 | Recherche documentaire / RAG | Quels compromis entre pertinence, fidélité et abstention ? | Corpus autorisé et protocole d'évaluation | Axe secondaire |
 | R03 | LLM locaux | Comment comparer qualité, latence et mémoire à conditions contrôlées ? | Définition des configurations et mesures | Envisagé |
 | R04 | Intelligence documentaire | Comment mesurer l'exactitude des champs extraits et l'incertitude ? | Taxonomie des erreurs et données annotées | Envisagé |
 | R05 | Anomalies | Comment évaluer la robustesse face au déséquilibre de classes et à la dérive ? | Jeux de référence et stratégie de validation | Envisagé |
